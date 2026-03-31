@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – QuorumMD</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy: #1A2B4A;
+      --navy-light: #243a61;
+      --accent: #2E7EED;
+      --text: #1a1a2e;
+      --text-muted: #555e7a;
+      --border: #e0e4ef;
+      --bg: #ffffff;
+      --bg-section: #f7f9fc;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--navy);
+      padding: 0;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-mark svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-name {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+
+    .logo-tagline {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.55);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 1px;
+    }
+
+    /* ── Hero band ── */
+    .hero {
+      background: var(--navy-light);
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 24px 30px;
+    }
+
+    .hero h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .hero .effective {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* ── Main layout ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    /* ── Intro block ── */
+    .intro {
+      background: var(--bg-section);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+      font-size: 0.97rem;
+      color: var(--text-muted);
+    }
+
+    .intro strong {
+      color: var(--text);
+    }
+
+    /* ── Section ── */
+    section {
+      margin-bottom: 44px;
+    }
+
+    section h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+
+    section h3 {
+      font-size: 0.97rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── "We do not" negative list ── */
+    .do-not-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .do-not-list li {
+      padding-left: 24px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .do-not-list li::before {
+      content: '✗';
+      position: absolute;
+      left: 0;
+      color: #d94f4f;
+      font-weight: 700;
+    }
+
+    /* ── Data table ── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .data-table th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 600;
+    }
+
+    .data-table th:first-child { border-radius: 6px 0 0 0; }
+    .data-table th:last-child  { border-radius: 0 6px 0 0; }
+
+    .data-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .data-table tr:nth-child(even) td {
+      background: var(--bg-section);
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* ── Highlight card ── */
+    .card {
+      background: var(--bg-section);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    /* ── Contact callout ── */
+    .contact-callout {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 10px;
+      padding: 28px 32px;
+      text-align: center;
+    }
+
+    .contact-callout h2 {
+      color: #fff;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+    }
+
+    .contact-callout p {
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 10px;
+    }
+
+    .contact-callout a {
+      color: #6db3ff;
+      font-weight: 600;
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 24px;
+      font-size: 0.82rem;
+    }
+
+    footer a {
+      color: rgba(255,255,255,0.65);
+    }
+
+    footer .sep {
+      margin: 0 10px;
+      opacity: 0.4;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.3rem; }
+      main { padding: 32px 18px 48px; }
+      .data-table { font-size: 0.82rem; }
+      .data-table th, .data-table td { padding: 8px 10px; }
+      .contact-callout { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="header-inner">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 
+                   10-4.48 10-10S17.52 2 12 2zm-1 
+                   14H9V8h2v8zm4 0h-2V8h2v8z"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">QuorumMD</span>
+        <span class="logo-tagline">Physician Intelligence for Field Reps</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Hero ── -->
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective Date: March 31, 2026</p>
+    </div>
+  </div>
+
+  <!-- ── Main Content ── -->
+  <main>
+
+    <!-- Intro -->
+    <div class="intro">
+      QuorumMD is committed to protecting your privacy. This policy explains how we collect, use, disclose, and safeguard information when you use the QuorumMD mobile application — a tool designed to help pharmaceutical and medical device field representatives find and research physicians using publicly available CMS data. <strong>By using the App, you agree to the practices described herein.</strong>
+    </div>
+
+    <!-- 1. Information We Collect -->
+    <section>
+      <h2>1. Information We Collect</h2>
+
+      <h3>1.1 Account Information</h3>
+      <p>When you register for or log in to QuorumMD, we collect:</p>
+      <ul>
+        <li><strong>Email address</strong> — used to identify your account</li>
+        <li><strong>Name</strong> — used to personalize your experience</li>
+      </ul>
+      <p>Authentication is handled via Keycloak, our identity and access management provider (see Section 5).</p>
+
+      <h3>1.2 App Usage Data</h3>
+      <p>While you use the App, we collect:</p>
+      <ul>
+        <li><strong>Physician search queries</strong> — the search terms you enter when looking up physicians (e.g., name, specialty, location)</li>
+        <li><strong>Favorites and saved physicians</strong> — the physician profiles you choose to bookmark or save within the App</li>
+      </ul>
+
+      <h3>1.3 Technical Data</h3>
+      <p>We may collect standard technical information to support app functionality and stability, including:</p>
+      <ul>
+        <li>Device type and operating system version</li>
+        <li>App version</li>
+        <li>Crash logs and error reports</li>
+      </ul>
+    </section>
+
+    <!-- 2. What We Do NOT Collect -->
+    <section>
+      <h2>2. Information We Do NOT Collect</h2>
+      <p>We want to be unambiguous about what QuorumMD does <strong>not</strong> collect or store:</p>
+      <ul class="do-not-list">
+        <li><strong>No patient data</strong> — QuorumMD has no mechanism to collect, process, or store any patient information</li>
+        <li><strong>No Protected Health Information (PHI)</strong> — We are not a covered entity or business associate under HIPAA in the context of this application; no PHI flows through QuorumMD</li>
+        <li><strong>No sensitive personal health data</strong> — QuorumMD does not ask for or store any health-related data about users</li>
+      </ul>
+
+      <h3>About Physician Data</h3>
+      <p>
+        The physician information displayed in QuorumMD is sourced exclusively from <strong>public datasets published by the Centers for Medicare &amp; Medicaid Services (CMS)</strong>, including the Medicare Provider Utilization and Payment Data. This data is:
+      </p>
+      <ul>
+        <li>Publicly available and released by the federal government</li>
+        <li>Not collected from patients or private health systems</li>
+        <li>Not individually identifiable health information as it pertains to patients</li>
+      </ul>
+    </section>
+
+    <!-- 3. How We Use Your Information -->
+    <section>
+      <h2>3. How We Use Your Information</h2>
+      <p>We use the information we collect solely to operate and improve QuorumMD:</p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Purpose</th>
+            <th>Data Used</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account authentication and session management</td>
+            <td>Email, name (via Keycloak)</td>
+          </tr>
+          <tr>
+            <td>Delivering physician search results</td>
+            <td>Search queries</td>
+          </tr>
+          <tr>
+            <td>Syncing and displaying your saved physicians</td>
+            <td>Favorites / saved physician lists</td>
+          </tr>
+          <tr>
+            <td>App stability and debugging</td>
+            <td>Technical / crash data</td>
+          </tr>
+          <tr>
+            <td>Improving search relevance and performance</td>
+            <td>Aggregated, anonymized query patterns</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>We do not:</strong></p>
+      <ul class="do-not-list">
+        <li>Sell your personal information to third parties</li>
+        <li>Share your data with pharmaceutical manufacturers, healthcare systems, or any commercial partners for marketing purposes</li>
+        <li>Use your data to build advertising profiles</li>
+        <li>Disclose your data to third parties except as described in this policy</li>
+      </ul>
+    </section>
+
+    <!-- 4. Legal Basis -->
+    <section>
+      <h2>4. Legal Basis for Processing</h2>
+      <p>If you are located in a jurisdiction with applicable data protection laws (e.g., GDPR, CCPA), our legal bases for processing your personal data are:</p>
+      <ul>
+        <li><strong>Contract performance</strong> — processing your account information to deliver the service you signed up for</li>
+        <li><strong>Legitimate interests</strong> — improving app stability and performance through anonymized technical data</li>
+        <li><strong>Consent</strong> — where explicitly requested for optional features</li>
+      </ul>
+    </section>
+
+    <!-- 5. Third-Party Services -->
+    <section>
+      <h2>5. Third-Party Services</h2>
+      <p>QuorumMD relies on the following third-party providers to deliver the App:</p>
+
+      <div class="card">
+        <h3>5.1 Amazon Web Services (AWS)</h3>
+        <p>
+          Our application infrastructure, databases, and servers are hosted on AWS. Your data is stored on AWS servers in the United States. AWS operates under its own security and compliance certifications (SOC 2, ISO 27001, etc.). For more information, visit <a href="https://aws.amazon.com/compliance/" target="_blank" rel="noopener">aws.amazon.com/compliance</a>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>5.2 Keycloak (Authentication)</h3>
+        <p>
+          Authentication and identity management are handled by Keycloak, an open-source identity provider deployed within our AWS infrastructure. Keycloak processes your email and name to create and manage your login session. We control and operate our own Keycloak instance — your credentials are not shared with any external Keycloak third party.
+        </p>
+      </div>
+
+      <p>We do not use third-party advertising SDKs, analytics brokers, or data brokers.</p>
+    </section>
+
+    <!-- 6. Data Retention -->
+    <section>
+      <h2>6. Data Retention</h2>
+      <p>We retain your data for as long as your account is active or as needed to provide the service:</p>
+      <ul>
+        <li><strong>Account information</strong> (email, name): Retained for the duration of your account. Deleted within 30 days of account deletion request.</li>
+        <li><strong>Search queries</strong>: Retained for up to 90 days for performance and debugging purposes, then purged or anonymized.</li>
+        <li><strong>Favorites / saved physicians</strong>: Retained until you delete them or delete your account.</li>
+        <li><strong>Technical / crash logs</strong>: Retained for up to 30 days.</li>
+      </ul>
+    </section>
+
+    <!-- 7. Your Rights -->
+    <section>
+      <h2>7. Your Rights and Choices</h2>
+      <p>Depending on your location, you may have the following rights with respect to your personal data:</p>
+      <ul>
+        <li><strong>Access</strong> — Request a copy of the personal data we hold about you</li>
+        <li><strong>Correction</strong> — Request correction of inaccurate data</li>
+        <li><strong>Deletion</strong> — Request deletion of your account and associated personal data</li>
+        <li><strong>Portability</strong> — Request your data in a portable format</li>
+        <li><strong>Objection</strong> — Object to certain processing activities</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:privacy@quorum-md.com">privacy@quorum-md.com</a>. We will respond within 30 days.</p>
+
+      <h3>Account Deletion</h3>
+      <p>
+        You may request account deletion at any time by contacting us at <a href="mailto:privacy@quorum-md.com">privacy@quorum-md.com</a>. Upon verification, we will delete your account and associated personal data within 30 days, except where retention is required by law.
+      </p>
+    </section>
+
+    <!-- 8. Data Security -->
+    <section>
+      <h2>8. Data Security</h2>
+      <p>We implement industry-standard security measures to protect your information, including:</p>
+      <ul>
+        <li>Encryption in transit (TLS/HTTPS) for all App-to-server communications</li>
+        <li>Encryption at rest for stored data on AWS infrastructure</li>
+        <li>Access controls limiting data access to authorized personnel only</li>
+        <li>Regular security reviews and monitoring</li>
+      </ul>
+      <p>No system is 100% secure. In the event of a data breach affecting your personal information, we will notify you in accordance with applicable law.</p>
+    </section>
+
+    <!-- 9. Children's Privacy -->
+    <section>
+      <h2>9. Children's Privacy</h2>
+      <p>
+        QuorumMD is intended solely for use by licensed pharmaceutical and medical device sales representatives. It is not directed at individuals under the age of 18. We do not knowingly collect personal information from minors. If we become aware that a minor has provided personal data, we will delete it promptly.
+      </p>
+    </section>
+
+    <!-- 10. Changes -->
+    <section>
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, we will revise the "Effective Date" at the top of this document and, where required by law, notify users via email or in-app notification. Continued use of the App after any update constitutes acceptance of the revised policy.
+      </p>
+    </section>
+
+    <!-- 11. Contact -->
+    <section>
+      <div class="contact-callout">
+        <h2>11. Contact Us</h2>
+        <p>For questions, concerns, or rights requests related to this Privacy Policy, contact:</p>
+        <p><strong style="color:#fff;">QuorumMD Privacy Team</strong></p>
+        <p>Email: <a href="mailto:privacy@quorum-md.com">privacy@quorum-md.com</a></p>
+        <p style="margin-top:14px; font-size:0.85rem; color:rgba(255,255,255,0.45);">We aim to respond to all inquiries within 30 days.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p>
+      &copy; 2026 QuorumMD. All rights reserved.
+      <span class="sep">|</span>
+      <a href="mailto:privacy@quorum-md.com">privacy@quorum-md.com</a>
+    </p>
+    <p style="margin-top:6px;">
+      This privacy policy should be reviewed by legal counsel prior to public release.
+    </p>
+  </footer>
+
+</body>
+</html>
